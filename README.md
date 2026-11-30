@@ -9,7 +9,7 @@
 
 A production-grade **Multimodal Agentic RAG** chatbot designed to analyse enterprise financial documents—including Annual Reports, Investor Presentations, Fact Sheets, and Earnings Call Transcripts (e.g., Infosys, TCS).
 
-Instead of blindly querying a vector database on every message, the assistant uses **agentic tool-calling** to decide when document retrieval is required, indexes **text, financial tables, and charts/diagrams**, streams both its **live reasoning process** and final response in real time, and traces every execution step in **LangSmith**.
+Instead of blindly querying a vector database on every message, the assistant uses **agentic tool-calling** to decide when document retrieval is required, indexes **text, financial tables, and charts/diagrams**, streams both its **live reasoning process** and final response in real time, and traces every execution step in **LangSmith**..
 
 ---
 
