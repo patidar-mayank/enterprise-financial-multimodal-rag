@@ -155,4 +155,4 @@ rm -rf storage/images/* storage/chroma_db/*
 
 ## License
 
-This project is open-source under the MIT License.
+This project is open-source under the MIT License
